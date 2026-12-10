@@ -20,7 +20,7 @@ ol{padding-left:20px}li{margin:8px 0}.cta{background:#000;color:#fff;border-radi
 @media print{.cover{min-height:auto}section{break-inside:avoid}}
 </style></head><body><div id="app"></div><script>window.SLUG=location.pathname.replace(/\/$/,"").split("/").pop()</script><script src="../../assets/reports.js"></script><script>
 (function(){
-var slug=(window.SLUG||'').toLowerCase(),Lr=(window.L||{})[slug],D=null;if(Lr){var cp=(window.G[Lr[5]]||[]).map(function(x){return{n:x[0],r:x[1],v:x[2],w:!!x[3]}});D={n:Lr[0],c:Lr[1],co:Lr[2],tp:Lr[3],ts:Lr[4],cp:cp,N:cp.length,W:cp.filter(function(c){return c.w}).length,demo:'https://dumisanimusaba7-ctrl.github.io/alldit-demos/d/'+slug+'/'}}
+var slug=(window.SLUG||'').toLowerCase(),Lr=(window.L||{})[slug],D=null;if(Lr){var cp=(window.G[Lr[5]]||[]).map(function(x){return{n:x[0],r:x[1],v:x[2],w:!!x[3]}});D={n:Lr[0],c:Lr[1],co:Lr[2],tp:Lr[3],ts:Lr[4],cp:cp,N:cp.length,W:cp.filter(function(c){return c.w}).length,demo:new URL('../../d/'+slug+'/',location.href).href}}
 var e=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 if(!D){document.getElementById('app').innerHTML='<div class="wrap" style="padding:80px 0"><h1>Report not found</h1></div>';return}
 var date=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
